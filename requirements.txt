@@ -1,0 +1,4 @@
+langchain-ollama
+oracledb
+opentelemetry-sdk
+openinference-instrumentation-langchain
